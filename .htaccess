@@ -1,0 +1,7 @@
+# Apache: make /khadke-family/index (and refreshes) serve the SPA
+RewriteEngine On
+RewriteBase /khadke-family/
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.html [L]
